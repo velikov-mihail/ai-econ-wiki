@@ -42,6 +42,7 @@ Matray writes for empirical economists, and his failure cases (merges, panel bal
   - [[concepts/domain-expertise-vs-ai-skills]]
 
 - **Related Summaries**
+  - [[summaries/jumpstart-ai-martin]]
   - [[summaries/verifying-llm-output]] — concrete checks that put the verification mindset into practice
   - [[summaries/integration-collaboration-substack]]
   - [[summaries/your-claude-md]]

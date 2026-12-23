@@ -516,6 +516,12 @@ All authors referenced in the knowledge base, with links to their summaries.
 
 - [[summaries/ai-normal-technology|AI as Normal Technology]] (with Arvind Narayanan)
 
+## Simon Martin
+
+*University of Vienna*
+
+- [[summaries/jumpstart-ai-martin|Jump-Starting AI Agents: A Practical Quick Start for Economists]]
+
 ## Siyang Liu
 
 - [[summaries/claude-wrds-public|Claude Code WRDS Toolkit (Liu fork)]]

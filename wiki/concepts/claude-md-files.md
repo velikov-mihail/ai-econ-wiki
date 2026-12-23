@@ -2,6 +2,7 @@
 title: "CLAUDE.md Files"
 tags: [concept, configuration, context-management, claude-code]
 sources:
+  - "[[summaries/jumpstart-ai-martin.md]]"
   - "[[summaries/your-claude-md.md]]"
   - "[[summaries/real-claude-md.md]]"
   - "[[summaries/learn-ai-coding-agents.md]]"
@@ -9,7 +10,7 @@ sources:
   - "[[summaries/my-claude-code-setup.md]]"
   - "[[summaries/cc-changed-how-i-work-5.md]]"
   - "[[summaries/cc-series-6-video-explainer.md]]"
-date_updated: 2026-04-05
+date_updated: 2026-12-22
 ---
 
 ## Definition
@@ -33,6 +34,8 @@ The concept has evolved from simple identity statements ("I'm a researcher") to 
 **Mele** ([[summaries/learn-ai-coding-agents.md]]) places CLAUDE.md within a broader configuration hierarchy: organization policies > user CLAUDE.md > project AGENTS.md > task-level skills > immediate prompt. He positions `AGENTS.md` as the primary project-level file (version-controlled, shared, portable across Claude Code, Cursor, and Gemini CLI) and `CLAUDE.md` as the personal-preferences layer.
 
 **Sant'Anna** ([[summaries/my-claude-code-setup.md]]) demonstrates the most complex configuration: 22 slash commands, 18 context-aware rules, and a `[LEARN:tag]` system where corrections persist in a MEMORY.md file across sessions. His setup shows how CLAUDE.md can anchor a full multi-agent academic workflow.
+
+**Martin ([[summaries/jumpstart-ai-martin.md|Jump-Starting AI Agents]])** offers a tool-neutral version: a plain `instructions.md` "contract" (scope, stages, output, software, style, checks, logging) paired with a `status.md` progress log. The agent reads both at the start of every session. He argues the main benefit is that 10–15 minutes of writing forces you to think the project through.
 
 ## Practical Implications
 

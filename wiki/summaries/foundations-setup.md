@@ -1,7 +1,7 @@
 ---
 title: "Foundations & Setup"
 tags: [category, foundations-setup]
-date_updated: 2026-10-27
+date_updated: 2026-12-22
 ---
 
 # Foundations & Setup
@@ -34,6 +34,7 @@ Getting started with AI coding tools: installation, privacy, environment configu
 - [[codex-102-bilal|Codex 102 for Academic Researchers]] — Bilal on long projects in Codex: subfolders, Plan Mode, custom agents, hooks
 - [[panjwani-codex-course|OpenAI Codex Full Course (4 Hours)]] — Panjwani's full-stack Codex course; five primitives of agentic coding; Codex-first recommendation
 - [[panjwani-guide-codex-economists|Guide to Codex for Economists]] — Panjwani's timestamped economist-specific viewing plan for the Codex course; skills as highest-leverage concept; four practical exercises
+- [[jumpstart-ai-martin|Jump-Starting AI Agents (Martin)]] — Bare-bones slides for economists: project = folder, `instructions.md` + `status.md`, plain text, no copy/paste, script every table, cite only what is in `literature/`
 
 ### Clinics & Workshops
 - [[mannheim-clinic-session1-video1|Mannheim AI Code Clinic — Session 1, Video 1 (Doerrenberg & Olbert)]] — Opening session of the Mannheim AI Code Clinic, May 20, 2026

@@ -34,6 +34,7 @@ This is the cleanest non-technical onramp currently public for getting research 
   - [[concepts/ai-for-non-coders]]
 
 - **Related Summaries**
+  - [[summaries/jumpstart-ai-martin]]
   - [[summaries/claude-code-102-bilal]]
   - [[summaries/codex-101-bilal]]
   - [[summaries/claude-code-newbies]]

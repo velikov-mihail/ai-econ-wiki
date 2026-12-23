@@ -6,7 +6,7 @@ date_updated: 2026-04-03
 
 # All Summaries
 
-This wiki contains **215** source summaries across the following categories.
+This wiki contains **216** source summaries across the following categories.
 
 ## Professional Productivity
 
@@ -88,6 +88,7 @@ See also: [[summaries/foundations-setup|Foundations & Setup overview]]
 - [[summaries/panjwani-guide-codex-economists|Guide to Codex for Economists]]
 - [[summaries/install-mac|Install Claude Code (Mac)]]
 - [[summaries/install-windows|Install Claude Code (Windows)]]
+- [[summaries/jumpstart-ai-martin|Jump-Starting AI Agents: A Practical Quick Start for Economists (Martin)]]
 - [[summaries/mcp-setup|MCP Setup - Connecting Claude Code to External Services]]
 - [[summaries/mannheim-clinic-session1-video1|Mannheim AI Code Clinic — Session 1, Video 1 (Doerrenberg & Olbert)]]
 - [[summaries/mannheim-clinic-session1-video2|Mannheim AI Code Clinic — Session 1, Video 2 (Olbert)]]

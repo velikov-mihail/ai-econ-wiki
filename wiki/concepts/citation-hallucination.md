@@ -2,11 +2,12 @@
 title: "Citation Hallucination"
 tags: [concept, academic-research, quality, ai-limitations]
 sources:
+  - "[[summaries/jumpstart-ai-martin.md]]"
   - "[[summaries/ars-claude-code.md]]"
   - "[[summaries/katmer-code.md]]"
   - "[[summaries/haaland-reviewer.md]]"
   - "[[summaries/kohler-agentic-reproduction.md]]"
-date_updated: 2026-05-15
+date_updated: 2026-12-22
 ---
 
 # Citation Hallucination
@@ -32,6 +33,7 @@ Standard mitigation is multi-tier verification: a programmatic API check against
 - **External post-publication audit beats internal checks.** ARS reports a real case where post-publication WebSearch verification found 21/68 reference issues (31% error rate) that survived three rounds of integrity checks.
 - **Anti-leakage protocol**: when an AI agent has a session corpus, force it to prefer session materials over its memory; flag `[MATERIAL GAP]` for missing content rather than filling from training data.
 - **Don't aggregate citations across model sessions** without re-verification — verified references in one session are not verified in the next.
+- **Cite only what you have on disk**: Martin's rule is that the agent may never add a reference to the `.bib` file unless the document is in `literature/`; it can suggest papers, but the author downloads them ([[summaries/jumpstart-ai-martin]])
 
 ## Key Sources
 
