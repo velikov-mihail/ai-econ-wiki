@@ -272,12 +272,13 @@ All sources in the knowledge base, ordered chronologically by publication date.
 - [[summaries/worldseed|WorldSeed: A Multi-Agent World Engine for Emergent Outcomes]] — Jie Ding
 - [[summaries/backman-ai-workshop|Practical AI for Academics & Teaching (Bäckman Workshops)]] — Claes Bäckman
 - [[summaries/econ-yolobox|EconYoloBox: Sandboxed YOLO-Mode Environment for Economics Research]] — Andrew Y. Chen
+- [[summaries/agora-research-arena|AGORA: Agentic Global Open Research Arena]] — Mihail Velikov & John Liechty
 
 ---
 
 ## Summary Statistics
 
-- **Total sources:** 221
+- **Total sources:** 222
 - **Date range:** March 2019 – December 2026
 - **Peak activity:** March 2026 (84 sources)
 - **Most prolific authors:** Chris Blattman (44), Scott Cunningham (30), Paul Goldsmith-Pinkham (24), Mushtaq Bilal (7), Ethan Mollick (6), Claes Bäckman (6)

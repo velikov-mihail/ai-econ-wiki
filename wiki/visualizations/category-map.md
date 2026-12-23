@@ -16,7 +16,7 @@ graph TD
     CS["<b>Claude Code Skills<br/>& Advanced</b><br/>32 summaries"]
     DA["<b>Data Analysis &<br/>Web Scraping</b><br/>10 summaries"]
     AR["<b>Academic Research<br/>& Publishing</b><br/>44 summaries"]
-    FE["<b>Finance &<br/>Econometrics</b><br/>22 summaries"]
+    FE["<b>Finance &<br/>Econometrics</b><br/>23 summaries"]
     AT["<b>AI Tools &<br/>Comparisons</b><br/>13 summaries"]
     IS["<b>Institutional &<br/>Societal</b><br/>25 summaries"]
     PP["<b>Professional<br/>Productivity</b><br/>13 summaries"]
