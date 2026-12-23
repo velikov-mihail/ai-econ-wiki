@@ -61,3 +61,4 @@ Vibe research, feedback machines, AI-assisted academic writing, and the future o
 - [[document-collection|Document Collection]] — Blattman's "email as database" pattern for document retrieval
 - [[writing-thinking-markus-162-5|Writing & Thinking (Markus Academy 162-5)]] — Goldsmith-Pinkham: style-guide skill, strategic-revision skill, editor-not-rewriter pattern
 - [[writing-thinking-ai-assistance|Writing & Thinking with AI Assistance (Substack)]] — Goldsmith-Pinkham companion post: writing-is-thinking / homogenization / banal-writing framing
+- [[ai-writing-detection-paulgp|How Do We Know If Writing Is AI?]] — Goldsmith-Pinkham runs a detector over every NBER and arXiv econ paper since 2022: about 25% and 50% have AI-flagged passages, with growth starting in 2025

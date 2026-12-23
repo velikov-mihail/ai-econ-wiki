@@ -6,7 +6,7 @@ date_updated: 2026-04-03
 
 # All Summaries
 
-This wiki contains **211** source summaries across the following categories.
+This wiki contains **212** source summaries across the following categories.
 
 ## Professional Productivity
 
@@ -213,6 +213,7 @@ See also: [[summaries/academic-research|AI for Academic Research & Publishing ov
 - [[summaries/feedback-machines|Feedback Machines: Writing and editing research papers with generative AI]]
 - [[summaries/korinek-2023|Generative AI for Economic Research: Use Cases and Implications for Economists]]
 - [[summaries/shock-genai-research-course|Generative AI for Research (UCT Course)]]
+- [[summaries/ai-writing-detection-paulgp|How Do We Know If Writing Is AI? (Goldsmith-Pinkham)]]
 - [[summaries/integration-collaboration-markus-162-8|Integration & Collaboration: Claude Code for Economists (Markus Academy 162-8)]]
 - [[summaries/integration-collaboration-substack|Integration and Collaboration in AI Research Work (Substack companion)]]
 - [[summaries/living-science|Introducing Living Science]]

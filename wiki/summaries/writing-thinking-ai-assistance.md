@@ -48,6 +48,7 @@ For Mihail's master-class audience, the three preliminary concerns (writing as t
   - [[concepts/ai-in-education]]
 
 - **Related Summaries**
+  - [[summaries/ai-writing-detection-paulgp]]
   - [[summaries/writing-thinking-markus-162-5]]
   - [[summaries/cc-series-44-four-criteria-referee]]
   - [[summaries/teaching-ai-your-voice]]

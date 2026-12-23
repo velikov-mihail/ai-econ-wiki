@@ -469,6 +469,7 @@ All authors referenced in the knowledge base, with links to their summaries.
 - [[summaries/integration-collaboration-markus-162-8|Integration & Collaboration: Claude Code for Economists (Markus Academy 162-8)]]
 - [[summaries/integration-collaboration-substack|Integration and Collaboration in AI Research Work (Substack companion)]]
 - [[summaries/ai-journals-submissions|AI in Journals, Conferences, and Submissions]]
+- [[summaries/ai-writing-detection-paulgp|How Do We Know If Writing Is AI?]]
 
 ## Pedro Sant'Anna
 

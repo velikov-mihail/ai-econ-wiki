@@ -2,9 +2,10 @@
 title: "Text as Data"
 tags: [concept, methodology, data]
 sources:
+  - "[[summaries/ai-writing-detection-paulgp.md]]"
   - "[[summaries/edgar-filings.md]]"
   - "[[summaries/web-scraping-economists.md]]"
-date_updated: 2026-04-03
+date_updated: 2026-12-22
 ---
 
 # Text as Data
@@ -27,6 +28,7 @@ Text analysis has become increasingly important in economics, with applications 
 - **Validate against human coding**: Compare AI classifications with human-coded samples
 - **Document your prompts**: The prompt used for text analysis is a methodological choice — report it
 - **Consider scale**: AI enables text analysis at scales previously impractical
+- **Use a placebo period when classifying AI text**: Goldsmith-Pinkham runs the detector on 2022 papers, written before ChatGPT was in wide use, to check the false positive rate ([[summaries/ai-writing-detection-paulgp]])
 
 ## Related Concepts
 

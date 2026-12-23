@@ -46,6 +46,7 @@ For Mihail's audience, this is also a useful pairing with Cunningham's referee-r
   - [[concepts/agentic-workflows]]
 
 - **Related Summaries**
+  - [[summaries/ai-writing-detection-paulgp]]
   - [[summaries/cc-series-38-plug-paulgp]]
   - [[summaries/large-datasets-economists]]
   - [[summaries/large-datasets-video]]
