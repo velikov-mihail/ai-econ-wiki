@@ -2,13 +2,14 @@
 title: "Human Capital and AI"
 tags: [concept, theory, society]
 sources:
+  - "[[summaries/will-ai-replace-ras.md]]"
   - "[[summaries/thread-jesusferna.md]]"
   - "[[summaries/panjwani-slides.md]]"
   - "[[summaries/ai-normal-technology.md]]"
   - "[[summaries/what-ai-got-wrong.md]]"
   - "[[summaries/train-left-station.md]]"
   - "[[summaries/stress-test-research-pipeline.md]]"
-date_updated: 2026-04-03
+date_updated: 2026-12-22
 ---
 
 # Human Capital and AI
@@ -23,6 +24,8 @@ AI's impact on human capital in academia operates through several channels:
 - **Judgment skills appreciate**: Knowing what questions to ask, what results mean, and what's worth studying becomes more valuable
 - **Taste matters more**: The ability to evaluate quality — in research design, writing, and analysis — becomes the scarce resource
 - **Learning agility**: The ability to quickly adopt new tools becomes essential as the landscape shifts
+
+**The training pipeline.** Goldsmith-Pinkham ([[summaries/will-ai-replace-ras]]) argues that judgment is learned by producing and verifying work under supervision. If AI takes over routine RA and TA tasks, the short-run saving may come at the cost of the next generation's judgment, so departments need to protect that practice on purpose, whether through pre-docs, graduate students or undergraduates.
 
 ## Practical Implications
 

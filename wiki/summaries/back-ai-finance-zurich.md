@@ -43,6 +43,7 @@ This is the wiki's most complete treatment of the *finance* curriculum under AI,
   - [[concepts/claude-code-skills]]
 
 - **Related Summaries**
+  - [[summaries/will-ai-replace-ras]]
   - [[summaries/velikov-edhec]]
   - [[summaries/backman-ai-workshop]]
   - [[summaries/kazinnik-cemfi-day1]]

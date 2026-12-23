@@ -6,7 +6,7 @@ date_updated: 2026-04-03
 
 # All Summaries
 
-This wiki contains **219** source summaries across the following categories.
+This wiki contains **220** source summaries across the following categories.
 
 ## Professional Productivity
 
@@ -59,6 +59,7 @@ See also: [[summaries/institutional-societal|Institutional & Societal Implicatio
 - [[summaries/train-left-station|The Train Has Left the Station: Agentic AI and the Future of Social Science Research]]
 - [[summaries/what-ai-got-wrong|What AI Got Wrong]]
 - [[summaries/ai-progress-mental-model|Why No One Can Agree About AI Progress Right Now]]
+- [[summaries/will-ai-replace-ras|Will AI Replace RAs/Professors/Economists? (Goldsmith-Pinkham)]]
 
 ## Foundations & Setup
 

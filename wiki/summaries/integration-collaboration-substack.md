@@ -71,6 +71,7 @@ Finally, the framing of the endgame is measured in a way most AI-and-research co
   - [[concepts/claude-code]]
 
 - **Related Summaries**
+  - [[summaries/will-ai-replace-ras]]
   - [[summaries/ai-writing-detection-paulgp]]
   - [[summaries/integration-collaboration-markus-162-8]]
   - [[summaries/permissions-sandboxes-substack]]

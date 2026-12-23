@@ -487,6 +487,7 @@ All authors referenced in the knowledge base, with links to their summaries.
 - [[summaries/ai-journals-submissions|AI in Journals, Conferences, and Submissions]]
 - [[summaries/ai-writing-detection-paulgp|How Do We Know If Writing Is AI?]]
 - [[summaries/published-ai-papers-paulgp|Published AI Economics Papers Have Arrived]]
+- [[summaries/will-ai-replace-ras|Will AI Replace RAs/Professors/Economists?]]
 
 ## Pedro Sant'Anna
 

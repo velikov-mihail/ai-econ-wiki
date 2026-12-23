@@ -2,6 +2,7 @@
 title: "Verifying AI Output"
 tags: [concept, quality, verification, methodology]
 sources:
+  - "[[summaries/will-ai-replace-ras.md]]"
   - "[[summaries/unhobbling-agent-harnesses.md]]"
   - "[[summaries/lean-finance-gregoire.md]]"
   - "[[summaries/verifying-llm-output.md]]"
@@ -23,6 +24,8 @@ Verifying AI output means building deliberate checks that establish whether AI-p
 ## Context & Background
 
 Agents are good at removing the errors that announce themselves: they iterate until code compiles, the script runs, and the table fills in. What remains are **silent errors**, outputs that look plausible but rest on a shortcut. Examples include a merge that drops half the sample, a panel balanced by deleting 40% of firm-years, clustering at the wrong level, or a proof step waved through with "clearly." Two features of LLMs make these errors dangerous. Models never flag their own uncertainty, and a model that produced an output is biased toward confirming it. Goldsmith-Pinkham calls the resulting backlog of unchecked results **verification debt**. Matray adds a third trait: the model is *quietly lazy*. It resolves ambiguity in the least-effort direction and declares work "redundant" to avoid it, so the question is not only "is this wrong?" but "is this cutting corners?" ([[summaries/matray-ai-guide|Matray]]).
+
+**Why the need doesn't fade.** Monitoring a human RA falls as trust builds. An AI agent starts fresh each session and has no reputation at stake, so checking costs may stay constant while output grows, which is how verification debt builds up ([[summaries/will-ai-replace-ras|Goldsmith-Pinkham]]).
 
 ## Key Principles
 
