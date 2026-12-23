@@ -2,6 +2,7 @@
 title: "Human-in-the-Loop"
 tags: [concept, quality, workflows]
 sources:
+  - "[[summaries/golub-capabilities-power.md]]"
   - "[[summaries/architecture-patterns.md]]"
   - "[[summaries/can-ai-replace-researchers.md]]"
   - "[[summaries/compilation-review.md]]"
@@ -10,7 +11,7 @@ sources:
   - "[[summaries/reflections-vibe-research.md]]"
   - "[[summaries/research-in-time-of-ai.md]]"
   - "[[summaries/vibe-research.md]]"
-date_updated: 2026-04-03
+date_updated: 2026-12-22
 ---
 
 # Human-in-the-Loop
@@ -32,6 +33,8 @@ HITL patterns in research include:
 ## Key Perspectives
 
 The plan-driven development approach embodies HITL principles — the AI proposes a plan, the researcher reviews and modifies it, then the AI executes with the researcher monitoring progress. This balances AI efficiency with human judgment.
+
+**Staying in the loop as a question of power.** Golub ([[summaries/golub-capabilities-power]]) argues that human involvement matters even if AI makes no errors, because in social and policy questions the analysis shapes the goals. The proposed test: delegate when you can commit in advance to what counts as success; stay involved when doing the work is likely to change what you want.
 
 ## Practical Implications
 

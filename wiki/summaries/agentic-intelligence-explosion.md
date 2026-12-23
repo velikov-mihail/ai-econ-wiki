@@ -49,6 +49,7 @@ Indirect but conceptually load-bearing. Several reasons it matters for the wiki 
   - [[concepts/agentic-workflows]]
 
 - **Related Summaries**
+  - [[summaries/golub-capabilities-power]]
   - [[summaries/gil-ai-acceleration-2027]]
   - [[summaries/thread-alexolegimas]]
   - [[summaries/ai-normal-technology]]

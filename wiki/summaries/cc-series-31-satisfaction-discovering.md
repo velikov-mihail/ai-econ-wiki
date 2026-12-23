@@ -35,6 +35,7 @@ This essay engages with fundamental questions about comparative advantage applie
   - [[concepts/research-productivity]]
 
 - **Related Summaries**
+  - [[summaries/golub-capabilities-power]]
   - [[summaries/cc-series-27-research-vs-publishing]]
   - [[summaries/cc-series-29-finding-facts]]
   - [[summaries/cc-series-32-modest-proposal-editors]]

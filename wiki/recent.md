@@ -8,8 +8,9 @@ date_updated: 2026-12-22
 
 The last 15 pages added to the wiki, newest first. Generated from git history — see [[visualizations/source-timeline|Source Timeline]] for sources ordered by publication date.
 
-- **2026-12-23** — [[summaries/lean-finance-gregoire|Can a Computer Check Your Proof? Lean for Financial Economists (Grégoire)]] — Vincent Grégoire
-- **2026-12-23** — [[concepts/formal-verification|Formal Verification & Lean]] (concept)
+- **2026-12-23** — [[summaries/golub-capabilities-power|Capabilities, Replacement, and Power (Golub)]] — Benjamin Golub
+- **2026-12-22** — [[summaries/lean-finance-gregoire|Can a Computer Check Your Proof? Lean for Financial Economists (Grégoire)]] — Vincent Grégoire
+- **2026-12-22** — [[concepts/formal-verification|Formal Verification & Lean]] (concept)
 - **2026-12-22** — [[summaries/snyderbench-hall|Can AI Out-Research My PhD Advisor? SnyderBench (Hall)]] — Andy Hall
 - **2026-12-22** — [[summaries/back-ai-finance-zurich|AI in Finance Education, University of Zurich (Back)]] — Kerry Back
 - **2026-12-22** — [[summaries/ai-journals-submissions|AI in Journals, Conferences, and Submissions (Goldsmith-Pinkham)]] — Paul Goldsmith-Pinkham
@@ -22,4 +23,3 @@ The last 15 pages added to the wiki, newest first. Generated from git history �
 - **2026-09-30** — [[summaries/beamer-parrot|Beyond the Stochastic Beamer Parrot (Bäckman)]] — Claes Bäckman
 - **2026-09-30** — [[summaries/barrios-skills|Barrios Skills — AI Workflows for Academic Research (Barrios)]] — John Manuel Barrios
 - **2026-09-30** — [[summaries/matray-ai-guide|AI Guide for Economists: Working with AI — A Philosophy (Matray)]] — Adrien Matray
-- **2026-09-30** — [[summaries/verifying-llm-output|Verifying LLM Output — for Academic Economists (Bäckman)]] — Claes Bäckman

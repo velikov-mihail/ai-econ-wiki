@@ -39,3 +39,4 @@ The broader impact of AI on academia, research institutions, and society.
 - [[ai-people-right-a-lot|The AI People Have Been Right a Lot]] — Matthews's public 2015 update; track record of AGI-pilled predictors
 - [[agentic-intelligence-explosion|Agentic AI and the Next Intelligence Explosion]] — Evans/Bratton/Agüera y Arcas: plural intelligence; society of thought inside reasoning models; institutional alignment vs. RLHF
 - [[gil-ai-acceleration-2027|AI 10X Acceleration in 2027 (Gil)]] — Investor's predictions: exponential capability vs. linear diffusion, the 99%/1%/0.0001% split, default agent swarms, weak vs. strong RSI
+- [[golub-capabilities-power|Capabilities, Replacement, and Power (Golub)]] — Why delegation is about power rather than capability: goals can't be separated from implementation, "moral-hazard rents for thought," and a test for what to delegate

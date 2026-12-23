@@ -131,6 +131,7 @@ All authors referenced in the knowledge base, with links to their summaries.
 - [[summaries/prompting-insights-golub|Prompting Insights: Modern AI for Economics Research]]
 - [[summaries/refine-ink-golub|Refine.ink: AI-Powered Referee Reports for Academic Papers]]
 - [[summaries/using-llms-cursor|Using LLMs with Cursor]]
+- [[summaries/golub-capabilities-power|Capabilities, Replacement, and Power]]
 
 ## Benjamin Kohler
 

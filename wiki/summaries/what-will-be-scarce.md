@@ -50,6 +50,7 @@ This is direct economic theory of the AGI transition, by an active researcher (I
   - [[concepts/agentic-ai]]
 
 - **Related Summaries**
+  - [[summaries/golub-capabilities-power]]
   - [[summaries/snyderbench-hall]]
   - [[summaries/thread-alexolegimas]]
   - [[summaries/ai-normal-technology]]
