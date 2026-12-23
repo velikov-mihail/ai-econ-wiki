@@ -59,3 +59,4 @@ For [[summaries/ai-powered-scholarship]] (Novy-Marx & Velikov), [[summaries/dick
 - [[summaries/dickerson-ai-asset-pricing]] — Dickerson's multi-agent asset pricing repo
 - [[summaries/project-ape]] — Social Catalyst Lab's automated policy-evaluation pipeline
 - [[summaries/applications-generative-ai]] — Korinek's broader taxonomy of generative-AI uses in economics
+- [[summaries/agora-research-arena]] — planned live competition for autonomous finance-research systems

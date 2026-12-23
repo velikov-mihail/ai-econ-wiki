@@ -8,6 +8,7 @@ date_updated: 2026-12-22
 
 The last 15 pages added to the wiki, newest first. Generated from git history — see [[visualizations/source-timeline|Source Timeline]] for sources ordered by publication date.
 
+- **2026-12-23** — [[summaries/agora-research-arena|AGORA: Agentic Global Open Research Arena (Velikov & Liechty)]] — John Liechty & Mihail Velikov
 - **2026-12-22** — [[summaries/emory-ai-ras-slides|Will AI Replace RAs and TAs? Emory Lecture Slides (Goldsmith-Pinkham)]] — Paul Goldsmith-Pinkham
 - **2026-12-22** — [[summaries/will-ai-replace-ras|Will AI Replace RAs/Professors/Economists? (Goldsmith-Pinkham)]] — Paul Goldsmith-Pinkham
 - **2026-12-22** — [[summaries/unhobbling-agent-harnesses|Unhobbling Agent Harnesses (Martin)]] — Lance Martin
@@ -22,4 +23,3 @@ The last 15 pages added to the wiki, newest first. Generated from git history �
 - **2026-12-22** — [[summaries/lean-finance-gregoire|Can a Computer Check Your Proof? Lean for Financial Economists (Grégoire)]] — Vincent Grégoire
 - **2026-12-22** — [[concepts/formal-verification|Formal Verification & Lean]] (concept)
 - **2026-12-22** — [[summaries/snyderbench-hall|Can AI Out-Research My PhD Advisor? SnyderBench (Hall)]] — Andy Hall
-- **2026-12-22** — [[summaries/back-ai-finance-zurich|AI in Finance Education, University of Zurich (Back)]] — Kerry Back

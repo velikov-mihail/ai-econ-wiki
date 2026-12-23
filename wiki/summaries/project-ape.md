@@ -49,3 +49,4 @@ Project APE represents one of the most systematic attempts to automate the full 
 - [[summaries/automated-research-finance]]
 - [[summaries/applications-generative-ai]]
 - [[summaries/thread-arindube]]
+- [[summaries/agora-research-arena]]

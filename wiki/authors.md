@@ -350,6 +350,12 @@ All authors referenced in the knowledge base, with links to their summaries.
 
 - [[summaries/kohler-agentic-reproduction|Read the Paper, Write the Code]] (with Kohler, Zollikofer, Hoyle & Ash)
 
+## John Liechty
+
+*Penn State, Smeal College of Business*
+
+- [[summaries/agora-research-arena|AGORA: Agentic Global Open Research Arena]] (with Mihail Velikov)
+
 ## John Manuel Barrios
 
 - [[summaries/barrios-skills|Barrios Skills — AI Workflows for Academic Research]]
@@ -430,6 +436,7 @@ All authors referenced in the knowledge base, with links to their summaries.
 - [[summaries/ai-powered-scholarship|AI-Powered (Finance) Scholarship]] (with Robert Novy-Marx)
 - [[summaries/velikov-smeal-cop|AI for Business & Economic Research: From Chatbots to Agents]]
 - [[summaries/velikov-edhec|EDHEC Master Class: Using AI for Research]]
+- [[summaries/agora-research-arena|AGORA: Agentic Global Open Research Arena]] (with John Liechty)
 
 ## Moran Koren
 

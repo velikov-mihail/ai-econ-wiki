@@ -19,6 +19,7 @@ AI applied to finance research, policy evaluation, and econometric analysis.
 
 
 ### Automated Research
+- [[agora-research-arena|AGORA (Velikov & Liechty)]] — Penn State live experiment, March 2027: up to ten autonomous systems, one confidential finance question, 72 hours, and a $5,000 prize awarded only if a paper merits it
 - [[project-ape|Project APE]] — Fully automated economics research pipeline with multi-model tournament
 - [[automated-research-finance|Automated Research in Finance]] — Lopez-Lira's pipeline seeking collaborators for journal submissions
 - [[zeropaper-gallery|ZeroPaper Gallery]] — Public catalog of 22 finance papers produced end-to-end by Lopez-Lira's ZeroPaper pipeline
