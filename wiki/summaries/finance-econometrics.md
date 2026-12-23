@@ -1,7 +1,7 @@
 ---
 title: "Finance & Econometrics Applications"
 tags: [category, finance-econometrics]
-date_updated: 2026-08-23
+date_updated: 2026-12-22
 ---
 
 # Finance & Econometrics Applications
@@ -35,6 +35,7 @@ AI applied to finance research, policy evaluation, and econometric analysis.
 - [[thread-jesusferna|Thread: Jesús Fernández-Villaverde]] — 12 arguments for traditional higher ed survival in AI era
 - [[thread-alexolegimas|Thread: Alex Olegi]] — Licklider's "Man-Computer Symbiosis" as frame for AI-research moment
 - [[thread-cblatts|Thread: Chris Blattman]] — Conversion from Claude Code skeptic to power user
+- [[back-ai-finance-zurich|AI in Finance Education, Zurich (Back)]] — Three-session faculty workshop: curriculum pillars and evidence on learning with AI; apps, MCP data servers, skills and agents; trading, open-weight models, fine-tuning and security
 
 ### Theory of AI in the Economy
 - [[what-will-be-scarce|What Will Be Scarce?]] — Imas: structural change toward relational sector with mimetic preferences

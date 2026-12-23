@@ -370,6 +370,12 @@ All authors referenced in the knowledge base, with links to their summaries.
 
 - [[summaries/aiesi-post-training|Post-Training LLMs (AIESI 2026)]]
 
+## Kerry Back
+
+*Rice University*
+
+- [[summaries/back-ai-finance-zurich|AI in Finance Education, University of Zurich]]
+
 ## Lilach Mollick
 
 *Wharton Generative AI Labs, University of Pennsylvania*

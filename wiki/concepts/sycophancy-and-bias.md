@@ -2,9 +2,10 @@
 title: "Sycophancy and Bias in AI"
 tags: [concept, risk, quality]
 sources:
+  - "[[summaries/back-ai-finance-zurich.md]]"
   - "[[summaries/agents-vs-skills.md]]"
   - "[[summaries/stress-test-plan.md]]"
-date_updated: 2026-04-03
+date_updated: 2026-12-22
 ---
 
 # Sycophancy and Bias in AI
@@ -29,6 +30,7 @@ For researchers, this is particularly dangerous because it can create a false se
 - **Agent debates**: Have multiple AI agents argue different positions on your research question
 - **Don't trust enthusiasm**: AI praise of your work is nearly meaningless — it praises almost everything
 - **Seek human feedback**: AI feedback is a supplement to, not replacement for, human peer review
+- **Agents can anchor experts, not just flatter them.** In an Anthropic experiment reported in [[summaries/back-ai-finance-zurich|Back's slides]], 86% of 50 practitioners' analytical decisions followed the agent's secretly assigned lean (50% by chance), and only 15% mentioned the agent. Ask the agent to run every defensible option and make an equally strong case for each
 
 ## Related Concepts
 

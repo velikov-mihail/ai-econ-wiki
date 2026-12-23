@@ -45,6 +45,7 @@ For empirical economists this is the canonical defensive checklist: minimize mou
   - [[concepts/agentic-workflows]]
 
 - **Related Summaries**
+  - [[summaries/back-ai-finance-zurich]]
   - [[summaries/econ-yolobox]]
   - [[summaries/permissions-openclaw-markus-162-7]]
   - [[summaries/claude-container]]

@@ -44,6 +44,7 @@ This is a ready-made curriculum for introducing economists to agentic AI, from a
   - [[concepts/version-control-research]]
 
 - **Related Summaries**
+  - [[summaries/back-ai-finance-zurich]]
   - [[summaries/ai-research-feedback-skills]]
   - [[summaries/beamer-parrot]]
   - [[summaries/feedback-machines]]

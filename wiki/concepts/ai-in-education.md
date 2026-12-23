@@ -2,12 +2,13 @@
 title: "AI in Education"
 tags: [concept, education, teaching]
 sources:
+  - "[[summaries/back-ai-finance-zurich.md]]"
   - "[[summaries/agentic-everything.md]]"
   - "[[summaries/backman-ai-workshop.md]]"
   - "[[summaries/baylor-ai-taskforce.md]]"
   - "[[summaries/stress-test-research-pipeline.md]]"
   - "[[summaries/thread-jesusferna.md]]"
-date_updated: 2026-10-27
+date_updated: 2026-12-22
 ---
 
 # AI in Education
@@ -32,6 +33,8 @@ Some sources argue that economics programs must urgently integrate AI literacy i
 ## Assessment After Agents
 
 Bäckman's teaching workshop ([[summaries/backman-ai-workshop]]) builds the day around a thesis an agent writes live during the lecture. His argument is that take-home grades have stopped measuring learning and AI detectors cannot fix that. He has faculty respond with rubric-based feedback plus an AI second opinion, oral-defence questions, a reusable grading skill built from their own rubric, and an explicit course AI policy.
+
+**Evidence and a class protocol from finance.** [[summaries/back-ai-finance-zurich|Kerry Back's Zurich workshop]] collects the learning evidence: AI that gives answers tends to lower later unaided performance (plain GPT-4 cut Turkish students' exam scores 17% while raising practice scores 48%), while AI that tutors with hints does not. Back's response is to flip the classroom: a short AI-written case, whiteboard discussion, 10 minutes of analysis with AI, then students present and defend their assumptions. For exams, students find the errors in deliberately flawed AI-generated spreadsheets.
 
 ## Practical Implications
 

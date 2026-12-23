@@ -35,6 +35,7 @@ This article directly addresses how social science faculty (especially those tea
   - [[concepts/domain-expertise-vs-ai-skills]]
 
 - **Related Summaries**
+  - [[summaries/back-ai-finance-zurich]]
   - [[summaries/ai-agents-econ-research]]
   - [[summaries/claude-code-what-comes-next]]
   - [[summaries/learn-ai-coding-agents]]

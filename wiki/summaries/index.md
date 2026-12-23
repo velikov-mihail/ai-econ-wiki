@@ -6,7 +6,7 @@ date_updated: 2026-04-03
 
 # All Summaries
 
-This wiki contains **207** source summaries across the following categories.
+This wiki contains **208** source summaries across the following categories.
 
 ## Professional Productivity
 
@@ -235,6 +235,7 @@ See also: [[summaries/academic-research|AI for Academic Research & Publishing ov
 
 See also: [[summaries/finance-econometrics|Finance & Econometrics Applications overview]]
 
+- [[summaries/back-ai-finance-zurich|AI in Finance Education, University of Zurich (Back)]]
 - [[summaries/ai-powered-scholarship|AI-Powered (Finance) Scholarship]]
 - [[summaries/claude-wrds-public|Claude Code WRDS Toolkit (Liu fork of Orłowski's claude-wrds-public)]]
 - [[summaries/claude-wrds-tools|Claude Code WRDS Toolkit (piotrek-orlowski/claude-wrds-public)]]
