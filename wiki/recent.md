@@ -8,7 +8,7 @@ date_updated: 2026-12-22
 
 The last 15 pages added to the wiki, newest first. Generated from git history — see [[visualizations/source-timeline|Source Timeline]] for sources ordered by publication date.
 
-- **2026-12-23** — [[summaries/emory-ai-ras-slides|Will AI Replace RAs and TAs? Emory Lecture Slides (Goldsmith-Pinkham)]] — Paul Goldsmith-Pinkham
+- **2026-12-22** — [[summaries/emory-ai-ras-slides|Will AI Replace RAs and TAs? Emory Lecture Slides (Goldsmith-Pinkham)]] — Paul Goldsmith-Pinkham
 - **2026-12-22** — [[summaries/will-ai-replace-ras|Will AI Replace RAs/Professors/Economists? (Goldsmith-Pinkham)]] — Paul Goldsmith-Pinkham
 - **2026-12-22** — [[summaries/unhobbling-agent-harnesses|Unhobbling Agent Harnesses (Martin)]] — Lance Martin
 - **2026-12-22** — [[summaries/skydive-cunningham|Skydive Driving Fable 5.2 Blew My Mind (Cunningham)]] — Scott Cunningham

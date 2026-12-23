@@ -1,7 +1,7 @@
 ---
 title: "Source Timeline"
 tags: [visualization, navigation, timeline]
-date_updated: 2026-09-30
+date_updated: 2026-12-22
 ---
 
 # Source Timeline
@@ -239,10 +239,32 @@ All sources in the knowledge base, ordered chronologically by publication date.
 - **August 2026** — [[summaries/verifying-llm-output|Verifying LLM Output — for Academic Economists]] — Claes Bäckman
 
 ### September
+- **September 10** — [[summaries/ai-writing-detection-paulgp|How Do We Know If Writing Is AI?]] — Paul Goldsmith-Pinkham
+- **September 28** — [[summaries/ai-journals-submissions|AI in Journals, Conferences, and Submissions]] — Paul Goldsmith-Pinkham
 - **September 29** — [[summaries/beamer-parrot|Beyond the Stochastic Beamer Parrot]] — Claes Bäckman
 - **September 29** — [[summaries/living-science|Introducing Living Science]] — Chenhao Tan
 - **September 2026** — [[summaries/barrios-skills|Barrios Skills — AI Workflows for Academic Research]] — John Manuel Barrios
 - **September 2026** — [[summaries/matray-ai-guide|AI Guide for Economists: Working with AI — A Philosophy]] — Adrien Matray
+
+### October
+- **October 29** — [[summaries/emory-ai-ras-slides|Will AI Replace RAs and TAs? Emory Lecture Slides]] — Paul Goldsmith-Pinkham
+- **October 2026** — [[summaries/jumpstart-ai-martin|Jump-Starting AI Agents: A Practical Quick Start for Economists]] — Simon Martin
+
+### November
+- **November 4** — [[summaries/back-ai-finance-zurich|AI in Finance Education, University of Zurich]] — Kerry Back
+- **November 4** — [[summaries/how-scientists-use-claude|How Scientists Use Claude]] — Anthropic
+- **November 4** — [[summaries/will-ai-replace-ras|Will AI Replace RAs/Professors/Economists?]] — Paul Goldsmith-Pinkham
+- **November 23** — [[summaries/snyderbench-hall|Can AI Out-Research My PhD Advisor? SnyderBench]] — Andy Hall
+- **November 2026** — [[summaries/lean-finance-gregoire|Can a Computer Check Your Proof? Lean for Financial Economists]] — Vincent Grégoire
+
+### December
+- **December 8** — [[summaries/unhobbling-agent-harnesses|Unhobbling Agent Harnesses]] — Lance Martin
+- **December 16** — [[summaries/rethinking-cc-best-practices|Rethinking Claude Code Best Practices]] — Lydia Hallie
+- **December 17** — [[summaries/gil-ai-acceleration-2027|AI 10X Acceleration in 2027]] — Elad Gil
+- **December 18** — [[summaries/skydive-cunningham|Skydive Driving Fable 5.2 Blew My Mind]] — Scott Cunningham
+- **December 22** — [[summaries/ai-publications-cunningham|Is AI Showing Up in Publications in Economics?]] — Scott Cunningham
+- **December 22** — [[summaries/golub-capabilities-power|Capabilities, Replacement, and Power]] — Benjamin Golub
+- **December 22** — [[summaries/published-ai-papers-paulgp|Published AI Economics Papers Have Arrived]] — Paul Goldsmith-Pinkham
 
 ### 2026 (date not specified)
 - [[summaries/point-by-point|Point by Point: Guided R&R Response Letters]] — Abhishek Nagaraj
@@ -255,7 +277,7 @@ All sources in the knowledge base, ordered chronologically by publication date.
 
 ## Summary Statistics
 
-- **Total sources:** 205
-- **Date range:** March 2019 – September 2026
+- **Total sources:** 221
+- **Date range:** March 2019 – December 2026
 - **Peak activity:** March 2026 (84 sources)
-- **Most prolific authors:** Chris Blattman (44), Scott Cunningham (28), Paul Goldsmith-Pinkham (19), Mushtaq Bilal (7), Ethan Mollick (6), Claes Bäckman (6)
+- **Most prolific authors:** Chris Blattman (44), Scott Cunningham (30), Paul Goldsmith-Pinkham (24), Mushtaq Bilal (7), Ethan Mollick (6), Claes Bäckman (6)
