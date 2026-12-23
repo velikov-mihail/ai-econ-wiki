@@ -488,6 +488,7 @@ All authors referenced in the knowledge base, with links to their summaries.
 - [[summaries/ai-writing-detection-paulgp|How Do We Know If Writing Is AI?]]
 - [[summaries/published-ai-papers-paulgp|Published AI Economics Papers Have Arrived]]
 - [[summaries/will-ai-replace-ras|Will AI Replace RAs/Professors/Economists?]]
+- [[summaries/emory-ai-ras-slides|Will AI Replace RAs and TAs? Emory Lecture Slides]]
 
 ## Pedro Sant'Anna
 

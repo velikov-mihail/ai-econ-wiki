@@ -38,6 +38,7 @@ This is the wiki's most direct treatment of RA and pre-doc jobs. For principal i
   - [[concepts/ai-adoption-academia]]
 
 - **Related Summaries**
+  - [[summaries/emory-ai-ras-slides]]
   - [[summaries/research-in-time-of-ai]]
   - [[summaries/integration-collaboration-substack]]
   - [[summaries/andrews-ai-research]]

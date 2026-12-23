@@ -33,6 +33,7 @@ The broader impact of AI on academia, research institutions, and society.
 - [[cc-series-21-faculty-adoption|Faculty Adoption of AI]] — AI agents as experience goods, security risks, subsidies needed
 - [[cc-series-31-satisfaction-discovering|Hadn't the Satisfaction Always Been in the Discovering]] — Intrinsic joy of research vs AI automation
 - [[will-ai-replace-ras|Will AI Replace RAs/Professors/Economists?]] — Goldsmith-Pinkham's Emory lecture: production vs. verification vs. judgment; AI as an RA with no career incentives; the real risk is the training pipeline
+- [[emory-ai-ras-slides|Will AI Replace RAs and TAs? (Emory slides)]] — The 60-slide deck behind the lecture; adds a point on labs paying economists to rank AI-written empirical papers
 
 ### Outlook
 - [[something-big-happening|Something Big Is Happening]] — Shumer on imminent AI disruption

@@ -2,6 +2,7 @@
 title: "Sycophancy and Bias in AI"
 tags: [concept, risk, quality]
 sources:
+  - "[[summaries/emory-ai-ras-slides.md]]"
   - "[[summaries/back-ai-finance-zurich.md]]"
   - "[[summaries/agents-vs-skills.md]]"
   - "[[summaries/stress-test-plan.md]]"
@@ -31,6 +32,7 @@ For researchers, this is particularly dangerous because it can create a false se
 - **Don't trust enthusiasm**: AI praise of your work is nearly meaningless — it praises almost everything
 - **Seek human feedback**: AI feedback is a supplement to, not replacement for, human peer review
 - **Agents can anchor experts, not just flatter them.** In an Anthropic experiment reported in [[summaries/back-ai-finance-zurich|Back's slides]], 86% of 50 practitioners' analytical decisions followed the agent's secretly assigned lean (50% by chance), and only 15% mentioned the agent. Ask the agent to run every defensible option and make an equally strong case for each
+- **Ask whose preferences the model learned.** Reward models aggregate many raters' choices, which can favor longer and more confident answers. Goldsmith-Pinkham's slides quote a pitch offering economists $250 an hour to rank AI-written empirical papers, so a small group's taste may shape how future models do empirical work ([[summaries/emory-ai-ras-slides]])
 
 ## Related Concepts
 
