@@ -2,12 +2,13 @@
 title: "AI as Normal Technology"
 tags: [concept, institutional-societal, technology-adoption]
 sources:
+  - "[[summaries/gil-ai-acceleration-2027.md]]"
   - "[[summaries/ai-normal-technology.md]]"
   - "[[summaries/bitter-lesson.md]]"
   - "[[summaries/shape-of-ai.md]]"
   - "[[summaries/something-big-happening.md]]"
   - "[[summaries/train-left-station.md]]"
-date_updated: 2026-04-03
+date_updated: 2026-12-22
 ---
 
 # AI as Normal Technology
@@ -35,6 +36,8 @@ This view pushes back against what Narayanan and Kapoor see as two distortions i
 **Shumer ([[summaries/something-big-happening.md|Something Big Is Happening]])** represents the strongest challenge to the "normal technology" view. He reports being personally displaced from technical work and cites METR measurements showing AI task completion duration doubling every 4-7 months. The recursive self-improvement dynamic (GPT-5.3 Codex "was instrumental in creating itself") suggests a pace of progress that may not fit historical technology adoption patterns. His framing is explicitly non-normal: this is a COVID-like disruption, not a slow industrial transition.
 
 **Messing and Tucker ([[summaries/train-left-station.md|The Train Has Left the Station]])** occupy the middle ground. They acknowledge that agentic AI is qualitatively different from chatbot-era tools while noting concrete risks and limitations (agents deleting data, security vulnerabilities, quality degradation). Their institutional analysis -- projecting strain on peer review, changes to RA hiring, need for new merit assessment -- is compatible with the "normal technology" view's emphasis on organizational adaptation as the binding constraint.
+
+**Gil ([[summaries/gil-ai-acceleration-2027.md|AI 10X Acceleration in 2027]])** borrows the electrification analogy but draws the opposite conclusion. Firms do have to be rebuilt around AI, yet capability compounds so much faster than understanding and deployment that a small AI-native group pulls away from everyone else before the gap closes. This is an investor's forecast rather than evidence, but it states the lag as something measurable: how far each group sits behind the frontier.
 
 ## Practical Implications
 

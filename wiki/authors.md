@@ -1,7 +1,7 @@
 ---
 title: "Author Index"
 tags: [index, authors, navigation]
-date_updated: 2026-08-23
+date_updated: 2026-12-22
 ---
 
 # Author Index
@@ -250,6 +250,10 @@ All authors referenced in the knowledge base, with links to their summaries.
 
 - [[summaries/ars-claude-code|Academic Research Skills for Claude Code (ARS)]]
 - [[summaries/ars-codex|Academic Research Skills for Codex (ARS-Codex)]]
+
+## Elad Gil
+
+- [[summaries/gil-ai-acceleration-2027|AI 10X Acceleration in 2027]]
 
 ## Elliott Ash
 

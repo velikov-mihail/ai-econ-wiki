@@ -6,7 +6,7 @@ date_updated: 2026-04-03
 
 # All Summaries
 
-This wiki contains **205** source summaries across the following categories.
+This wiki contains **206** source summaries across the following categories.
 
 ## Professional Productivity
 
@@ -32,6 +32,7 @@ See also: [[summaries/professional-productivity|Professional Productivity overvi
 
 See also: [[summaries/institutional-societal|Institutional & Societal Implications overview]]
 
+- [[summaries/gil-ai-acceleration-2027|AI 10X Acceleration in 2027 (Gil)]]
 - [[summaries/ai-10x-research|AI Is Already 10x-ing Academic Research. How Do We Get to 100x?]]
 - [[summaries/ai-normal-technology|AI as Normal Technology]]
 - [[summaries/kansoy-ai-future-research|AI, Ideas, and the Future of Research (Kansoy Deck)]]

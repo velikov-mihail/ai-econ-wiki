@@ -1,13 +1,14 @@
 ---
 title: "Recent"
 tags: [index, recent]
-date_updated: 2026-10-27
+date_updated: 2026-12-22
 ---
 
 # Recent
 
 The last 15 pages added to the wiki, newest first. Generated from git history — see [[visualizations/source-timeline|Source Timeline]] for sources ordered by publication date.
 
+- **2026-12-23** — [[summaries/gil-ai-acceleration-2027|AI 10X Acceleration in 2027 (Gil)]] — Elad Gil
 - **2026-10-27** — [[summaries/econ-yolobox|EconYoloBox: Sandboxed YOLO-Mode Environment for Economics Research]] — Andrew Y. Chen
 - **2026-10-27** — [[concepts/agent-sandboxing|Agent Sandboxing & Permission Modes]] (concept)
 - **2026-10-27** — [[summaries/backman-ai-workshop|Practical AI for Academics & Teaching (Bäckman Workshops)]] — Claes Bäckman
@@ -22,4 +23,3 @@ The last 15 pages added to the wiki, newest first. Generated from git history �
 - **2026-08-23** — [[summaries/kazinnik-cemfi-day5|Economics with LLMs — Day 5: LLMs as Economic Subjects]] — Sophia Kazinnik
 - **2026-08-23** — [[summaries/kazinnik-cemfi-day4|Economics with LLMs — Day 4: Synthetic Agents, Simulations, and Counterfactuals]] — Sophia Kazinnik
 - **2026-08-23** — [[summaries/kazinnik-cemfi-day3|Economics with LLMs — Day 3: Forecasting, Prediction, and Survey Augmentation]] — Sophia Kazinnik
-- **2026-08-23** — [[summaries/kazinnik-cemfi-day2|Economics with LLMs — Day 2: Natural Language Understanding and Measurement]] — Sophia Kazinnik

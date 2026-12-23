@@ -40,6 +40,7 @@ For Mihail's master-class audience, this is a useful counterweight to the discip
   - [[concepts/jagged-frontier]]
 
 - **Related Summaries**
+  - [[summaries/gil-ai-acceleration-2027]]
   - [[summaries/academics-wake-up-3]]
   - [[summaries/something-big-happening]]
   - [[summaries/bitter-lesson]]
