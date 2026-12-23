@@ -80,6 +80,7 @@ All authors referenced in the knowledge base, with links to their summaries.
 *Stanford GSB / Hoover Institution*
 
 - [[summaries/ai-10x-research|AI is Already 10x-ing Academic Research. How Do We Get to 100x?]]
+- [[summaries/snyderbench-hall|Can AI Out-Research My PhD Advisor? SnyderBench]]
 
 ## Aniket Panjwani
 

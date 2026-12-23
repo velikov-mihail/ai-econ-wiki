@@ -2,6 +2,7 @@
 title: "Research Quality with AI"
 tags: [concept, quality, methodology, research]
 sources:
+  - "[[summaries/snyderbench-hall.md]]"
   - "[[summaries/architecture-patterns.md]]"
   - "[[summaries/can-ai-replace-researchers.md]]"
   - "[[summaries/compilation-review.md]]"
@@ -10,7 +11,7 @@ sources:
   - "[[summaries/reflections-vibe-research.md]]"
   - "[[summaries/research-in-time-of-ai.md]]"
   - "[[summaries/research-paper-disappear.md]]"
-date_updated: 2026-04-03
+date_updated: 2026-12-22
 ---
 
 # Research Quality with AI
@@ -28,6 +29,8 @@ Quality assurance strategies include:
 - **Data validation**: Confirming that AI-processed data matches expected patterns and constraints
 - **Peer review adaptation**: Developing review practices that account for AI involvement
 - **Stress testing**: Deliberately probing AI outputs for weaknesses and edge cases
+
+**Design quality and question quality are diverging.** In Hall's SnyderBench ([[summaries/snyderbench-hall]]), 2026 frontier models beat a leading political scientist's published research designs in blind comparisons, but only one of 19 models clearly beat the benchmark on the importance of the question. PhD graders agreed with each other on 80% of design comparisons and just 57% of question comparisons, so part of what the field calls "contribution" may not be a stable, measurable quality.
 
 ## Practical Implications
 

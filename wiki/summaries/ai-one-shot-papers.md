@@ -38,6 +38,7 @@ This is directly relevant to applied microeconomics and empirical finance, where
 
 ## Related Summaries
 
+- [[summaries/snyderbench-hall]]
 - [[summaries/ai-journals-submissions]]
 - [[summaries/research-in-time-of-ai]]
 - [[summaries/can-ai-replace-researchers]]

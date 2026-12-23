@@ -2,6 +2,7 @@
 title: "The Jagged Frontier"
 tags: [concept, theory, ai-limitations]
 sources:
+  - "[[summaries/snyderbench-hall.md]]"
   - "[[summaries/academics-wake-up-2.md]]"
   - "[[summaries/academics-wake-up.md]]"
   - "[[summaries/ai-normal-technology.md]]"
@@ -11,7 +12,7 @@ sources:
   - "[[summaries/what-ai-got-wrong.md]]"
   - "[[summaries/cc-changed-how-i-work-4.md]]"
   - "[[summaries/cc-series-7-beautiful-decks.md]]"
-date_updated: 2026-04-05
+date_updated: 2026-12-22
 ---
 
 # The Jagged Frontier
@@ -30,6 +31,8 @@ This jaggedness creates two distinct failure modes for users:
 ## Key Perspectives
 
 Multiple sources in this wiki reference the jagged frontier, particularly in discussions of AI adoption in academia. The concept explains why some researchers have transformative experiences with AI while others are disappointed — the outcome depends heavily on which tasks they try.
+
+- **The frontier inside research itself**: [[summaries/snyderbench-hall|SnyderBench]] finds 2026 models strong at research design but little improved at choosing questions, so capability differs sharply between two steps of the same project
 
 ## Practical Implications
 

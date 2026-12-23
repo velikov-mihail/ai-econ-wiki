@@ -36,6 +36,7 @@ Vibe research, feedback machines, AI-assisted academic writing, and the future o
 - [[openai-automated-researcher|OpenAI Automated Researcher]] — OpenAI's plan for fully automated research by 2028
 - [[research-paper-disappear|When Will the Research Paper Disappear?]] — Cowen on the obsolescence of static papers
 - [[korinek-2023|Generative AI for Economic Research]] — Korinek on use cases and implications for economists
+- [[snyderbench-hall|Can AI Out-Research My PhD Advisor? (SnyderBench)]] — Hall: 2026 models beat a leading political scientist's published research *designs* (up to 93% of comparisons) but mostly not the *questions*, on which PhD graders barely agree
 
 ### Empirical Workflows & Verification
 - [[cc-series-12-empirical-research|How I Use Claude Code for Empirical Research]] — Cunningham's MixtapeTools, Referee 2, cross-language replication

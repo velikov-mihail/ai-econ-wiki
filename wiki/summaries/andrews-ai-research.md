@@ -39,6 +39,7 @@ A rare perspective from a top-tier econometrician on AI's implications specifica
   - [[concepts/ai-limitations]]
 
 - **Related Summaries**
+  - [[summaries/snyderbench-hall]]
   - [[summaries/academics-wake-up]]
   - [[summaries/train-left-station]]
   - [[summaries/research-in-time-of-ai]]
