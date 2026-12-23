@@ -576,6 +576,7 @@ All authors referenced in the knowledge base, with links to their summaries.
 
 - [[summaries/vibe-research|Vibe Research]]
 - [[summaries/vibe-research-2|Vibe Research II: My Three Days with Fable 5]]
+- [[summaries/lean-finance-gregoire|Can a Computer Check Your Proof? Lean for Financial Economists]]
 
 ## Will Douglas Heaven
 

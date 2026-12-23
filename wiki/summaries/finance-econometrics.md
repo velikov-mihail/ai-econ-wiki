@@ -37,5 +37,6 @@ AI applied to finance research, policy evaluation, and econometric analysis.
 - [[thread-cblatts|Thread: Chris Blattman]] — Conversion from Claude Code skeptic to power user
 - [[back-ai-finance-zurich|AI in Finance Education, Zurich (Back)]] — Three-session faculty workshop: curriculum pillars and evidence on learning with AI; apps, MCP data servers, skills and agents; trading, open-weight models, fine-tuning and security
 
-### Theory of AI in the Economy
+### Theory & AI in the Economy
 - [[what-will-be-scarce|What Will Be Scarce?]] — Imas: structural change toward relational sector with mimetic preferences
+- [[lean-finance-gregoire|Lean for Financial Economists (Grégoire)]] — Machine-checked proof of Kyle (1985) written with Claude Code; Lean verifies the proof, not the statement; what Mathlib still lacks for finance

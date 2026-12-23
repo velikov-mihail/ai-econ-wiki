@@ -6,7 +6,7 @@ date_updated: 2026-04-03
 
 # Concept Pages
 
-**70** cross-cutting concept pages synthesizing ideas across multiple sources.
+**71** cross-cutting concept pages synthesizing ideas across multiple sources.
 
 - [[concepts/ai-adoption-academia|AI Adoption in Academia]]
 - [[concepts/ai-agents|AI Agents]]
@@ -48,6 +48,7 @@ date_updated: 2026-04-03
 - [[concepts/emergent-behavior|Emergent Behavior in Multi-Agent Systems]]
 - [[concepts/empirical-methods|Empirical Methods and AI]]
 - [[concepts/feedback-machines|Feedback Machines]]
+- [[concepts/formal-verification|Formal Verification & Lean]]
 - [[concepts/future-of-academic-publishing|Future of Academic Publishing]]
 - [[concepts/hard-vs-easy-tasks|Hard vs. Easy Tasks with AI]]
 - [[concepts/human-capital|Human Capital and AI]]

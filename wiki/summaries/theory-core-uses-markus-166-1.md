@@ -50,6 +50,7 @@ Ortoleva's editorial concern about AI-generated extensions is a concrete instanc
   - [[concepts/future-of-academic-publishing]]
 
 - **Related Summaries**
+  - [[summaries/lean-finance-gregoire]]
   - [[summaries/theory-miniseries-markus-166]]
   - [[summaries/ai-creativity-markus-166-2]]
   - [[summaries/which-model-markus-166-3]]

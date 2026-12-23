@@ -6,7 +6,7 @@ date_updated: 2026-04-03
 
 # All Summaries
 
-This wiki contains **209** source summaries across the following categories.
+This wiki contains **210** source summaries across the following categories.
 
 ## Professional Productivity
 
@@ -238,6 +238,7 @@ See also: [[summaries/finance-econometrics|Finance & Econometrics Applications o
 
 - [[summaries/back-ai-finance-zurich|AI in Finance Education, University of Zurich (Back)]]
 - [[summaries/ai-powered-scholarship|AI-Powered (Finance) Scholarship]]
+- [[summaries/lean-finance-gregoire|Can a Computer Check Your Proof? Lean for Financial Economists (Grégoire)]]
 - [[summaries/claude-wrds-public|Claude Code WRDS Toolkit (Liu fork of Orłowski's claude-wrds-public)]]
 - [[summaries/claude-wrds-tools|Claude Code WRDS Toolkit (piotrek-orlowski/claude-wrds-public)]]
 - [[summaries/kazinnik-cemfi-day1|Economics with LLMs — Day 1: Foundations, Applications, and Agentic Tools]]

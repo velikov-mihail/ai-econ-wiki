@@ -42,6 +42,7 @@ Most AI tooling in this wiki targets empirical pipelines: data, regressions, rep
   - [[concepts/human-in-the-loop]]
 
 - **Related Summaries**
+  - [[summaries/lean-finance-gregoire]]
   - [[summaries/theory-miniseries-markus-166]]
   - [[summaries/theory-core-uses-markus-166-1]]
   - [[summaries/prompts-swarms-markus-166-4]] — Sandomirskiy's prover/verifier/judge pattern and agent swarms

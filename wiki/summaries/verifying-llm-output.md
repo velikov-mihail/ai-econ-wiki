@@ -43,6 +43,7 @@ This is the most complete practical verification protocol in the wiki for empiri
   - [[concepts/citation-hallucination]]
 
 - **Related Summaries**
+  - [[summaries/lean-finance-gregoire]]
   - [[summaries/integration-collaboration-substack]] — Goldsmith-Pinkham's verification-debt protocol, which Bäckman builds on
   - [[summaries/integration-collaboration-markus-162-8]]
   - [[summaries/cc-series-24-agents-auditing-did]] — Cunningham's multi-agent, cross-language DiD audit

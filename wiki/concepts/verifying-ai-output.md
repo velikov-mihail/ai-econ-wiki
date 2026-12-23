@@ -2,6 +2,7 @@
 title: "Verifying AI Output"
 tags: [concept, quality, verification, methodology]
 sources:
+  - "[[summaries/lean-finance-gregoire.md]]"
   - "[[summaries/verifying-llm-output.md]]"
   - "[[summaries/koren-theorist-toolbox.md]]"
   - "[[summaries/matray-ai-guide.md]]"
@@ -11,7 +12,7 @@ sources:
   - "[[summaries/cc-changed-how-i-work-3.md]]"
   - "[[summaries/prompts-swarms-markus-166-4.md]]"
   - "[[summaries/kohler-agentic-reproduction.md]]"
-date_updated: 2026-09-30
+date_updated: 2026-12-22
 ---
 
 # Verifying AI Output
@@ -34,6 +35,7 @@ Across sources, the same handful of principles recur:
 - **Don't let the agent grade its own test.** When independently reimplementing a result, run the script yourself: an agent that sees an implausible number will "debug towards plausibility."
 - **Make unverified status visible and enforced.** Typed placeholders (`\unproven{}`), a verification ladder (informal → Lean-verified → readable), and hooks that mechanically block "done" without sign-off ([[summaries/koren-theorist-toolbox|Koren]]).
 - **The human must understand, not just approve.** Comprehension checks, such as a quiz on the empirical consequences of a change, keep the researcher actually in the loop rather than rubber-stamping.
+- **A passing check is only as good as what it checks.** Lean can certify an AI-written proof, but Grégoire's first machine-checked Kyle (1985) proof assumed the result it was meant to derive ([[summaries/lean-finance-gregoire]]). Read the statement yourself and have an independent model compare it with your claim. See [[concepts/formal-verification]]
 
 ## A Ladder of Checks (cost vs. strength)
 

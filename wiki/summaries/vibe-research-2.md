@@ -42,6 +42,7 @@ This post illustrates the frontier of what a single researcher can accomplish wi
 
 ## Related Summaries
 
+- [[summaries/lean-finance-gregoire]]
 - [[summaries/vibe-research|Vibe Research (Grégoire)]]
 - [[summaries/reflections-vibe-research|Reflections on Vibe Researching (Gans)]]
 - [[summaries/ai-one-shot-papers|AI One-Shot Papers (Goldsmith-Pinkham)]]
