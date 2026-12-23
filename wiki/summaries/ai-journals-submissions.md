@@ -9,6 +9,7 @@ date_published: 2026-09-28
 
 - **Author/Source**: Paul Goldsmith-Pinkham, via Substack
 - **Original**: [https://paulgp.substack.com/p/ai-in-journals-conferences-and-submissions](https://paulgp.substack.com/p/ai-in-journals-conferences-and-submissions)
+- **Update**: In December 2026 the author partly reversed the "no surge" reading after classifying *published* articles. See [[summaries/published-ai-papers-paulgp]].
 
 - **Key Ideas**
   - **AI use is up sharply, and working papers are up by about a quarter.** Goldsmith-Pinkham's earlier estimate puts AI writing at 25–50% of working papers as of summer 2026. January–August paper counts grew 26% on arXiv and 24% at NBER, and output per *incumbent* author rose about 23% and 18%, so incumbents probably account for most of the growth.
@@ -36,6 +37,7 @@ This is one of the few data-based checks on the "flood of submissions" predictio
   - [[concepts/reproducibility-transparency]]
 
 - **Related Summaries**
+  - [[summaries/ai-publications-cunningham]]
   - [[summaries/published-ai-papers-paulgp]]
   - [[summaries/ai-writing-detection-paulgp]]
   - [[summaries/cc-series-27-research-vs-publishing]]

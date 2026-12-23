@@ -37,6 +37,7 @@ This article directly addresses how AI agents will reshape the economics publish
   - [[concepts/vibe-research]]
 
 - **Related Summaries**
+  - [[summaries/ai-publications-cunningham]]
   - [[summaries/published-ai-papers-paulgp]]
   - [[summaries/ai-journals-submissions]]
   - [[summaries/cc-series-29-finding-facts]]

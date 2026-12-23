@@ -57,6 +57,7 @@ Vibe research, feedback machines, AI-assisted academic writing, and the future o
 - [[point-by-point|Point by Point: R&R Response Letters]] — Nagaraj's web app: per-concern workspaces, completeness tracking, LaTeX export
 - [[ai-journals-submissions|AI in Journals, Conferences, and Submissions]] — Goldsmith-Pinkham's data: working papers up about 25%, conference submissions ordinary, journals uneven and fee-sensitive; 34 of the top 50 journals have only publisher-level AI policies
 - [[published-ai-papers-paulgp|Published AI Economics Papers Have Arrived]] — Goldsmith-Pinkham revises his view: 20% of 2026 articles (39% by volume) open with mostly AI-written text, from 1% in top-25 journals to about 40% in ranks 200–500
+- [[ai-publications-cunningham|Is AI Showing Up in Publications in Economics?]] — Cunningham on why AI papers reach field journals first: agents make manuscript supply elastic, public data is easy to automate, and norms don't bind
 
 ### Writing & Voice
 - [[teaching-ai-your-voice|Teaching AI Your Voice]] — Blattman's method for preserving authorial style

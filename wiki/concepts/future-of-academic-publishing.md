@@ -2,6 +2,7 @@
 title: "Future of Academic Publishing"
 tags: [concept, academic-research, society]
 sources:
+  - "[[summaries/ai-publications-cunningham.md]]"
   - "[[summaries/published-ai-papers-paulgp.md]]"
   - "[[summaries/ai-journals-submissions.md]]"
   - "[[summaries/can-ai-replace-researchers.md]]"
@@ -35,6 +36,7 @@ AI is affecting every stage of academic publishing:
 - **Invest in replicability**: AI makes it easier for others to check your work — ensure it holds up
 - **Consider AI-first formats**: Structured, machine-readable papers may become preferred
 - **Check the publisher's AI policy too**: 34 of the top 50 RePEc journals have disclosure rules only at the publisher level, and definitions differ (the AEA covers AI *editing*; the *Journal of Labor Economics* covers writing and substantial rewriting)
+- **Expect congestion at field journals first**: [[summaries/ai-publications-cunningham|Cunningham]] argues they accept public-data papers that agents can produce, collect rejections from higher up, and have fewer resources. Hard-to-collect data is a partial shield
 
 ## Related Concepts
 
