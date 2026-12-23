@@ -2,10 +2,11 @@
 title: "Future of Academic Publishing"
 tags: [concept, academic-research, society]
 sources:
+  - "[[summaries/ai-journals-submissions.md]]"
   - "[[summaries/can-ai-replace-researchers.md]]"
   - "[[summaries/openai-automated-researcher.md]]"
   - "[[summaries/research-paper-disappear.md]]"
-date_updated: 2026-04-03
+date_updated: 2026-12-22
 ---
 
 # Future of Academic Publishing
@@ -22,12 +23,15 @@ AI is affecting every stage of academic publishing:
 - **Dissemination**: AI-generated summaries and translations broaden audience reach
 - **Volume**: The potential for AI to dramatically increase submission volumes raises quality concerns
 
+**What the 2026 data show.** The predicted flood is visible in working papers but not yet across journals. [[summaries/ai-journals-submissions|Goldsmith-Pinkham]] finds January–August 2026 papers up 26% on arXiv and 24% at NBER, mostly from incumbents, while AEA, SFS and WFA conference submissions look ordinary and journal growth ranges from flat (AER) to substantial (QJE, *Journal of Finance*). Growth is higher where submission fees are zero or low. The journal sample is small and selected, and working papers may turn out to be a leading indicator.
+
 ## Practical Implications
 
 - **Prepare for changing norms**: Journal policies on AI use are evolving rapidly
 - **Develop AI review skills**: Reviewers will need to evaluate AI-assisted manuscripts
 - **Invest in replicability**: AI makes it easier for others to check your work — ensure it holds up
 - **Consider AI-first formats**: Structured, machine-readable papers may become preferred
+- **Check the publisher's AI policy too**: 34 of the top 50 RePEc journals have disclosure rules only at the publisher level, and definitions differ (the AEA covers AI *editing*; the *Journal of Labor Economics* covers writing and substantial rewriting)
 
 ## Related Concepts
 

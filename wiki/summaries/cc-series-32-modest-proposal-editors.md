@@ -37,6 +37,7 @@ This article provides the most actionable framework in Cunningham's series for h
   - [[concepts/research-productivity]]
 
 - **Related Summaries**
+  - [[summaries/ai-journals-submissions]]
   - [[summaries/cc-series-27-research-vs-publishing]]
   - [[summaries/cc-series-29-finding-facts]]
   - [[summaries/cc-series-31-satisfaction-discovering]]

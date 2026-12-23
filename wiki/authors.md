@@ -460,6 +460,7 @@ All authors referenced in the knowledge base, with links to their summaries.
 - [[summaries/skills-specifying-thinking|Skills: Specifying How an Agent Should Think (Substack companion)]]
 - [[summaries/integration-collaboration-markus-162-8|Integration & Collaboration: Claude Code for Economists (Markus Academy 162-8)]]
 - [[summaries/integration-collaboration-substack|Integration and Collaboration in AI Research Work (Substack companion)]]
+- [[summaries/ai-journals-submissions|AI in Journals, Conferences, and Submissions]]
 
 ## Pedro Sant'Anna
 

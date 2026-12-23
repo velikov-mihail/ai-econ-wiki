@@ -37,6 +37,7 @@ This article directly addresses how AI agents will reshape the economics publish
   - [[concepts/vibe-research]]
 
 - **Related Summaries**
+  - [[summaries/ai-journals-submissions]]
   - [[summaries/cc-series-29-finding-facts]]
   - [[summaries/cc-series-31-satisfaction-discovering]]
   - [[summaries/cc-series-32-modest-proposal-editors]]

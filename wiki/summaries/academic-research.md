@@ -1,7 +1,7 @@
 ---
 title: "AI for Academic Research & Publishing"
 tags: [category, academic-research]
-date_updated: 2026-10-27
+date_updated: 2026-12-22
 ---
 
 # AI for Academic Research & Publishing
@@ -53,6 +53,7 @@ Vibe research, feedback machines, AI-assisted academic writing, and the future o
 - [[cc-series-44-four-criteria-referee|Four Criteria for Using Agents (Referee Reports)]] — Cunningham's split-pdf → deck → referee2 → blindspot → tikz pipeline
 - [[haaland-reviewer|Reviewer: Multi-Agent Reviewer for Econ Papers]] — Haaland's 10-step Codex pipeline with schema-validated reviewers, parser repair, privacy-first repo hygiene
 - [[point-by-point|Point by Point: R&R Response Letters]] — Nagaraj's web app: per-concern workspaces, completeness tracking, LaTeX export
+- [[ai-journals-submissions|AI in Journals, Conferences, and Submissions]] — Goldsmith-Pinkham's data: working papers up about 25%, conference submissions ordinary, journals uneven and fee-sensitive; 34 of the top 50 journals have only publisher-level AI policies
 
 ### Writing & Voice
 - [[teaching-ai-your-voice|Teaching AI Your Voice]] — Blattman's method for preserving authorial style
