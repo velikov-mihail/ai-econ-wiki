@@ -2,6 +2,7 @@
 title: "Future of Academic Publishing"
 tags: [concept, academic-research, society]
 sources:
+  - "[[summaries/published-ai-papers-paulgp.md]]"
   - "[[summaries/ai-journals-submissions.md]]"
   - "[[summaries/can-ai-replace-researchers.md]]"
   - "[[summaries/openai-automated-researcher.md]]"
@@ -24,6 +25,8 @@ AI is affecting every stage of academic publishing:
 - **Volume**: The potential for AI to dramatically increase submission volumes raises quality concerns
 
 **What the 2026 data show.** The predicted flood is visible in working papers but not yet across journals. [[summaries/ai-journals-submissions|Goldsmith-Pinkham]] finds January–August 2026 papers up 26% on arXiv and 24% at NBER, mostly from incumbents, while AEA, SFS and WFA conference submissions look ordinary and journal growth ranges from flat (AER) to substantial (QJE, *Journal of Finance*). Growth is higher where submission fees are zero or low. The journal sample is small and selected, and working papers may turn out to be a leading indicator.
+
+**Update, December 2026: it has reached print.** [[summaries/published-ai-papers-paulgp|Goldsmith-Pinkham]] now finds that 20% of 2026 articles across journals (39% weighted by volume) open with mostly AI-written text, up from zero in 2022–23. The share runs from 1% in the top 25 journals to about 40% in ranks 200–500. Long publication lags explain part of the gap at the top, but not all of it.
 
 ## Practical Implications
 

@@ -474,6 +474,7 @@ All authors referenced in the knowledge base, with links to their summaries.
 - [[summaries/integration-collaboration-substack|Integration and Collaboration in AI Research Work (Substack companion)]]
 - [[summaries/ai-journals-submissions|AI in Journals, Conferences, and Submissions]]
 - [[summaries/ai-writing-detection-paulgp|How Do We Know If Writing Is AI?]]
+- [[summaries/published-ai-papers-paulgp|Published AI Economics Papers Have Arrived]]
 
 ## Pedro Sant'Anna
 

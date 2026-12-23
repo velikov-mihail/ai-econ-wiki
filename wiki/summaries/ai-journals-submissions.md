@@ -36,6 +36,7 @@ This is one of the few data-based checks on the "flood of submissions" predictio
   - [[concepts/reproducibility-transparency]]
 
 - **Related Summaries**
+  - [[summaries/published-ai-papers-paulgp]]
   - [[summaries/ai-writing-detection-paulgp]]
   - [[summaries/cc-series-27-research-vs-publishing]]
   - [[summaries/cc-series-32-modest-proposal-editors]]

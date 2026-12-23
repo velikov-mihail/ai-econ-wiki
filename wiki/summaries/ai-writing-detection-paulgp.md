@@ -37,6 +37,7 @@ This is the wiki's best measurement of how far AI writing has spread in economic
   - [[concepts/ai-adoption-academia]]
 
 - **Related Summaries**
+  - [[summaries/published-ai-papers-paulgp]]
   - [[summaries/ai-journals-submissions]]
   - [[summaries/writing-thinking-ai-assistance]]
   - [[summaries/writing-thinking-markus-162-5]]
