@@ -1,13 +1,13 @@
 ---
 title: "AI in Business & Economic Research"
 tags: [home]
-date_updated: 2026-09-30
+date_updated: 2026-12-22
 ---
 
 
 # AI in Business & Economic Research
 
-A curated knowledge base on using AI tools and workflows for business and economic research. Built from 184+ web articles, academic papers, and practitioner guides.
+A curated knowledge base on using AI tools and workflows for business and economic research. Built from 221 web articles, academic papers, and practitioner guides.
 
 ## Recent
 
