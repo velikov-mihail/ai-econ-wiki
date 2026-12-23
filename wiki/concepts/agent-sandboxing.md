@@ -2,11 +2,12 @@
 title: "Agent Sandboxing & Permission Modes"
 tags: [concept, sandboxing, security, autonomous-agents, claude-code]
 sources:
+  - "[[summaries/rethinking-cc-best-practices.md]]"
   - "[[summaries/claude-container.md]]"
   - "[[summaries/econ-yolobox.md]]"
   - "[[summaries/permissions-openclaw-markus-162-7.md]]"
   - "[[summaries/permissions-sandboxes-substack.md]]"
-date_updated: 2026-10-27
+date_updated: 2026-12-22
 ---
 
 # Agent Sandboxing & Permission Modes
@@ -30,6 +31,7 @@ Goldsmith-Pinkham ([[summaries/permissions-openclaw-markus-162-7]], [[summaries/
 - **Network allowlists.** A firewall that allows only the model providers (plus chosen research sites) blocks data exfiltration and prompt-injected downloads. It also blocks legitimate browsing, which is why the setups pair it with an escape hatch.
 - **Credentials are the soft spot.** An unsandboxed agent in your home directory can reach `~/.ssh` and every API key. Even inside a container, credential relays (e.g., attaching VS Code to the container) can leak host access.
 - **Sandboxing does not protect your data.** A container limits what the agent can *do*, not what the model *sees*. Mounted confidential data still goes to the provider. For that problem see [[concepts/data-privacy]]: API versus subscription terms, Bedrock, PII filtering and local models.
+- **Auto mode vs. human approval.** In an Anthropic test with 1,053 people, about 14% caught a planted dangerous command, while auto mode blocked 89% ([[summaries/rethinking-cc-best-practices]]). That supports the view that manual approval gives false security, though auto mode is still a model and can miss things. Use deny rules for anything that can't be undone, and a sandbox to limit what running code can reach.
 
 ## Practical Implications
 

@@ -2,6 +2,7 @@
 title: "CLAUDE.md Files"
 tags: [concept, configuration, context-management, claude-code]
 sources:
+  - "[[summaries/rethinking-cc-best-practices.md]]"
   - "[[summaries/jumpstart-ai-martin.md]]"
   - "[[summaries/your-claude-md.md]]"
   - "[[summaries/real-claude-md.md]]"
@@ -36,6 +37,8 @@ The concept has evolved from simple identity statements ("I'm a researcher") to 
 **Sant'Anna** ([[summaries/my-claude-code-setup.md]]) demonstrates the most complex configuration: 22 slash commands, 18 context-aware rules, and a `[LEARN:tag]` system where corrections persist in a MEMORY.md file across sessions. His setup shows how CLAUDE.md can anchor a full multi-agent academic workflow.
 
 **Martin ([[summaries/jumpstart-ai-martin.md|Jump-Starting AI Agents]])** offers a tool-neutral version: a plain `instructions.md` "contract" (scope, stages, output, software, style, checks, logging) paired with a `status.md` progress log. The agent reads both at the start of every session. He argues the main benefit is that 10–15 minutes of writing forces you to think the project through.
+
+**Hallie ([[summaries/rethinking-cc-best-practices.md|Rethinking Claude Code Best Practices]])** argues for *shorter* files with newer models. Keep only what Claude cannot see from the files, give the reason for each rule, and drop folder descriptions, all-caps emphasis and step-by-step instructions, which newer models can apply too broadly. A rule that must never be broken belongs in a deny rule, a hook or a CI check. This revises earlier advice in the wiki that favored detailed, emphatic instructions.
 
 ## Practical Implications
 

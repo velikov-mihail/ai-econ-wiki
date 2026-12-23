@@ -388,6 +388,12 @@ All authors referenced in the knowledge base, with links to their summaries.
 
 - [[summaries/wharton-prompt-library|Prompt Library (Wharton Generative AI Labs)]] (with Ethan Mollick)
 
+## Lydia Hallie
+
+*Anthropic*
+
+- [[summaries/rethinking-cc-best-practices|Rethinking Claude Code Best Practices]]
+
 ## Marcel Olbert
 
 *Mannheim Business School*

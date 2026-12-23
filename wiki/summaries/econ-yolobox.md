@@ -39,6 +39,7 @@ This is the most complete off-the-shelf sandbox in the wiki for economists who w
   - [[concepts/document-processing]]
 
 - **Related Summaries**
+  - [[summaries/rethinking-cc-best-practices]]
   - [[summaries/claude-container]]
   - [[summaries/permissions-sandboxes-substack]]
   - [[summaries/permissions-openclaw-markus-162-7]]

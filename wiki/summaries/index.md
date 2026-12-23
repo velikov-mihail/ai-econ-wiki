@@ -6,7 +6,7 @@ date_updated: 2026-04-03
 
 # All Summaries
 
-This wiki contains **216** source summaries across the following categories.
+This wiki contains **217** source summaries across the following categories.
 
 ## Professional Productivity
 
@@ -152,6 +152,7 @@ See also: [[summaries/claude-code-skills|Claude Code Skills & Advanced Workflows
 - [[summaries/daaf-framework|DAAF: Data Analyst Augmentation Framework]]
 - [[summaries/katmer-code|KatmerCode: Claude Code inside Obsidian]]
 - [[summaries/cc-series-38-plug-paulgp|Part 38: A Plug for Paul Goldsmith-Pinkham's Markus Academy Series]]
+- [[summaries/rethinking-cc-best-practices|Rethinking Claude Code Best Practices (Hallie)]]
 - [[summaries/skill-library|Skill Library]]
 - [[summaries/skills-markus-162-6|Skills: Claude Code for Economists (Markus Academy 162-6)]]
 - [[summaries/skills-specifying-thinking|Skills: Specifying How an Agent Should Think (Substack companion)]]

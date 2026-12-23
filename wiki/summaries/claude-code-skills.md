@@ -1,7 +1,7 @@
 ---
 title: "Claude Code Skills & Advanced Workflows"
 tags: [category, claude-code-skills]
-date_updated: 2026-04-03
+date_updated: 2026-12-22
 ---
 
 # Claude Code Skills & Advanced Workflows
@@ -25,6 +25,7 @@ Building skills, the DAAF framework, continuous improvement, and compilation wor
 ### Configuration & Improvement
 - [[continuous-improvement|Continuous Improvement]] — Iterative refinement of AI-assisted workflows
 - [[real-claude-md|A Real CLAUDE.md]] — Annotated real-world CLAUDE.md example
+- [[rethinking-cc-best-practices|Rethinking Claude Code Best Practices (Hallie)]] — For hours-long sessions the setup matters more than the prompt: a pruned CLAUDE.md, auto mode, deny rules, sandbox, tests first, Stop hooks and fresh-agent review
 
 ### Adoption & Experience
 - [[cc-changed-how-i-work-1|Claude Code Changed How I Work (Part 1)]] — Cunningham on the shift from vibe coding to agentic coding
