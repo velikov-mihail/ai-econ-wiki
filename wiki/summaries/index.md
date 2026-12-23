@@ -6,7 +6,7 @@ date_updated: 2026-04-03
 
 # All Summaries
 
-This wiki contains **218** source summaries across the following categories.
+This wiki contains **219** source summaries across the following categories.
 
 ## Professional Productivity
 
@@ -176,6 +176,7 @@ See also: [[summaries/ai-agents|AI Agents & Agentic AI overview]]
 - [[summaries/learn-ai-coding-agents|Learn About AI Coding Agents]]
 - [[summaries/my580-agentic-ai|MY580: Agentic AI for Social Science and Data Science Research]]
 - [[summaries/scientist-one|ScientistOne: Towards Human-Level Autonomous Research via Chain-of-Evidence]]
+- [[summaries/unhobbling-agent-harnesses|Unhobbling Agent Harnesses (Martin)]]
 - [[summaries/worldseed|WorldSeed: A Multi-Agent World Engine for Emergent Outcomes]]
 
 ## Data Analysis & Web Scraping

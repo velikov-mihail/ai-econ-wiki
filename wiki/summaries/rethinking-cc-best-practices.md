@@ -39,6 +39,7 @@ Most researchers don't need CODEOWNERS or cloud threads. Four ideas transfer dir
   - [[concepts/agentic-workflows]]
 
 - **Related Summaries**
+  - [[summaries/unhobbling-agent-harnesses]]
   - [[summaries/your-claude-md]]
   - [[summaries/claude-code-hacks]]
   - [[summaries/permissions-sandboxes-substack]]

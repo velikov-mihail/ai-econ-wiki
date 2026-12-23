@@ -1,7 +1,7 @@
 ---
 title: "AI Agents & Agentic AI"
 tags: [category, ai-agents]
-date_updated: 2026-05-15
+date_updated: 2026-12-22
 ---
 
 # AI Agents & Agentic AI
@@ -29,6 +29,7 @@ Agent frameworks, agentic workflows, and autonomous AI systems for research.
 - [[agents-vs-skills|Agents vs Skills]] — Decision framework for skills vs agents in Claude Code
 - [[learn-ai-coding-agents|Learn About AI Coding Agents]] — Skills, rules, subagents, and configuration hierarchy
 - [[claude-dispatch|Claude Dispatch and the Power of Interfaces]] — Mollick on interface design and cognitive load
+- [[unhobbling-agent-harnesses|Unhobbling Agent Harnesses (Martin)]] — Anti-patterns that slow newer models: verification rituals, per-step reviewers, forced sub-agents, tiny token budgets and all-caps boosters, with cost estimates from a toy benchmark
 
 ### Autonomous Research Systems
 - [[scientist-one|ScientistOne: Autonomous Research via Chain-of-Evidence]] — Google Cloud AI Research: CoE Audit finds systematic integrity failures in every autonomous system tested (21% hallucinated refs, 42% score verification), while all match human expert solution quality

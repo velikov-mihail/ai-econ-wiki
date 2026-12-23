@@ -382,6 +382,12 @@ All authors referenced in the knowledge base, with links to their summaries.
 
 - [[summaries/back-ai-finance-zurich|AI in Finance Education, University of Zurich]]
 
+## Lance Martin
+
+*Anthropic*
+
+- [[summaries/unhobbling-agent-harnesses|Unhobbling Agent Harnesses]]
+
 ## Lilach Mollick
 
 *Wharton Generative AI Labs, University of Pennsylvania*

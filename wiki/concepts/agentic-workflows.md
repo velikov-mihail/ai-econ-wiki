@@ -2,6 +2,7 @@
 title: "Agentic Workflows"
 tags: [concept, ai-agents, workflows, automation]
 sources:
+  - "[[summaries/unhobbling-agent-harnesses.md]]"
   - "[[summaries/agentic-everything.md]]"
   - "[[summaries/ai-agents-econ-research.md]]"
   - "[[summaries/claude-code-what-comes-next.md]]"
@@ -11,7 +12,7 @@ sources:
   - "[[summaries/cc-changed-how-i-work-3.md]]"
   - "[[summaries/cc-changed-how-i-work-4.md]]"
   - "[[summaries/cc-series-6-video-explainer.md]]"
-date_updated: 2026-04-05
+date_updated: 2026-12-22
 ---
 
 ## Definition
@@ -37,6 +38,8 @@ For economics researchers, the agentic paradigm changes the production function 
 **Blattman** ([[summaries/agents-vs-skills.md]]) distinguishes between skills (which share the main conversation context) and agents (which run in isolated sub-processes). The key insight is the **self-bias problem**: an agent reviewing its own work in the same conversation systematically finds its output acceptable. Fresh-context agents provide genuinely independent critique, analogous to external peer review.
 
 **Mele** ([[summaries/learn-ai-coding-agents.md]]) clarifies the configuration hierarchy: skills add knowledge (like a recipe book), sub-agents parallelize work (like hiring a contractor). The full priority stack runs from organization policies through user CLAUDE.md, project AGENTS.md, task-level skills, to the immediate prompt.
+
+**Martin ([[summaries/unhobbling-agent-harnesses.md|Unhobbling Agent Harnesses]])** warns that scaffolding built for older models can hold back newer ones. On Anthropic's toy benchmark, reviewing every tool call raised cost about 89% and forced delegation about 55%, with no accuracy gain reported for either. The advice is to state goals and completion criteria, check finished work, and re-test the setup whenever the model changes.
 
 ## Practical Implications
 

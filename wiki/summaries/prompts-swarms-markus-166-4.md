@@ -63,6 +63,7 @@ Finally, **non-determinism as a reason to re-run** is a point economists should 
   - [[concepts/claude-code-skills]]
 
 - **Related Summaries**
+  - [[summaries/unhobbling-agent-harnesses]]
   - [[summaries/theory-miniseries-markus-166]]
   - [[summaries/which-model-markus-166-3]]
   - [[summaries/ai-creativity-markus-166-2]]
