@@ -38,6 +38,7 @@ The essay introduces researchers to the emerging security landscape of AI agents
   - [[concepts/claude-code]]
 
 - **Related Summaries**
+  - [[summaries/skydive-cunningham]]
   - [[summaries/cc-series-21-faculty-adoption]]
   - [[summaries/cc-series-24-agents-auditing-did]]
   - [[summaries/cc-series-21-attention-congestion]]

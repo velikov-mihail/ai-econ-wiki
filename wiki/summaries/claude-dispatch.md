@@ -39,6 +39,7 @@ The interface problem is acutely relevant to economists. Most researchers access
   - [[concepts/cognitive-load-and-ai]]
 
 - **Related Summaries**
+  - [[summaries/skydive-cunningham]]
   - [[summaries/claude-code-what-comes-next]]
   - [[summaries/agentic-everything]]
   - [[summaries/ai-agents-generative-ai]]

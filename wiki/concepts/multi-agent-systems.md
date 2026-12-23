@@ -2,13 +2,14 @@
 title: "Multi-Agent Systems"
 tags: [concept, ai-agents, architecture]
 sources:
+  - "[[summaries/skydive-cunningham.md]]"
   - "[[summaries/ars-claude-code.md]]"
   - "[[summaries/haaland-reviewer.md]]"
   - "[[summaries/worldseed.md]]"
   - "[[summaries/coarse-ink.md]]"
   - "[[summaries/cc-series-24-agents-auditing-did.md]]"
   - "[[summaries/ai-creativity-markus-166-2.md]]"
-date_updated: 2026-08-23
+date_updated: 2026-12-22
 ---
 
 # Multi-Agent Systems
@@ -25,6 +26,8 @@ Two design philosophies are visible in current tools:
 A third philosophy appears in mathematical proof search: **parallel exploration with a stopping rule**. GPT-5.6 Sol Ultra proved the cycle double cover conjecture by spawning 64 agents to pursue different proof strategies simultaneously, under an explicit instruction not to return an answer before eight hours of work ([[summaries/ai-creativity-markus-166-2|Markus Academy 166-2]]). Here the agents share a goal rather than roles, and the orchestrator's job is to kill converging branches rather than to sequence outputs. The swarm buys coverage of a large search space; the minimum-runtime instruction buys persistence past the point where a single session would give up.
 
 Cross-cutting design concerns include: (1) preventing the agents from sharing a cognitive frame ("frame-lock" — the Devil's Advocate attacks arguments but never premises); (2) anti-sycophancy protocols so reviewers don't concede under pushback; (3) traceability — every output linked back to the agent that produced it, the inputs it saw, and the schema it passed.
+
+A looser variant is **one vendor's agent operating another's**. Cunningham ([[summaries/skydive-cunningham]]) had OpenAI's Skydive, which controls the screen, write prompts for Claude Code through its desktop app to collect archival records. It is a single anecdote, and it requires giving the controlling agent access to the whole computer.
 
 ## Practical Implications
 

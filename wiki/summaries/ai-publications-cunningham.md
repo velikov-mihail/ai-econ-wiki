@@ -35,6 +35,7 @@ The practical message for authors is that **proprietary or hard-to-collect data 
   - [[concepts/automated-research]]
 
 - **Related Summaries**
+  - [[summaries/skydive-cunningham]]
   - [[summaries/cc-series-27-research-vs-publishing]]
   - [[summaries/cc-series-32-modest-proposal-editors]]
   - [[summaries/ai-journals-submissions]]

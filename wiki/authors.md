@@ -565,6 +565,7 @@ All authors referenced in the knowledge base, with links to their summaries.
 - [[summaries/cc-series-38-plug-paulgp|Part 38: A Plug for Goldsmith-Pinkham's Markus Academy Series]]
 - [[summaries/cc-series-44-four-criteria-referee|Part 44: Four Criteria for Using Agents (Referee Reports)]]
 - [[summaries/ai-publications-cunningham|Is AI Showing Up in Publications in Economics?]]
+- [[summaries/skydive-cunningham|Skydive Driving Fable 5.2 Blew My Mind]]
 
 ## Social Catalyst Lab
 

@@ -1,7 +1,7 @@
 ---
 title: "AI Tools & Comparisons"
 tags: [category, ai-tools]
-date_updated: 2026-08-23
+date_updated: 2026-12-22
 ---
 
 # AI Tools & Comparisons
@@ -20,6 +20,7 @@ Comparing AI tools (ChatGPT, Claude, Cursor, NotebookLM) and choosing the right 
 - [[coarse-ink|coarse.ink]] — Open-source AI paper reviewer (~$2/review) by Van Dijcke
 - [[notebooklm|NotebookLM]] — Blattman on Google's NotebookLM for research
 - [[sign-of-future-gpt55|Sign of the Future: GPT-5.5]] — Mollick: PhD paper from 4 prompts, models/apps/harnesses frame
+- [[skydive-cunningham|Skydive Driving Fable 5.2 (Cunningham)]] — First impressions of OpenAI's computer-use app operating Claude Code to find and file 60+ archival records; needs full access to your machine
 
 ### Model Choice for Theory
 - [[which-model-markus-166-3|Which Model to Use for Theory (Markus Academy 166-3)]] — Ortoleva's intelligence-vs-stamina tradeoff; Pro/$20/free recommendations; browser beats agents for proof work

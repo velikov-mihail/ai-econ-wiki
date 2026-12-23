@@ -6,7 +6,7 @@ date_updated: 2026-04-03
 
 # All Summaries
 
-This wiki contains **217** source summaries across the following categories.
+This wiki contains **218** source summaries across the following categories.
 
 ## Professional Productivity
 
@@ -116,6 +116,7 @@ See also: [[summaries/ai-tools|AI Tools & Comparisons overview]]
 - [[summaries/notebooklm|NotebookLM: Document-Grounded AI for Research]]
 - [[summaries/refine-ink-golub|Refine.ink: AI-Powered Referee Reports for Academic Papers]]
 - [[summaries/sign-of-future-gpt55|Sign of the Future: GPT-5.5]]
+- [[summaries/skydive-cunningham|Skydive Driving Fable 5.2 Blew My Mind (Cunningham)]]
 - [[summaries/teaching-ai-your-voice|Teaching AI Your Voice]]
 - [[summaries/using-llms-cursor|Using LLMs with Cursor: Modern AI for Economics Research]]
 - [[summaries/which-model-markus-166-3|Which Model to Use for Theory (Markus Academy 166-3)]]
