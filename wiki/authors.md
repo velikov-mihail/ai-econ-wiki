@@ -91,6 +91,10 @@ All authors referenced in the knowledge base, with links to their summaries.
 - [[summaries/panjwani-codex-course|OpenAI Codex Full Course (4 Hours): Build & Ship]]
 - [[summaries/panjwani-guide-codex-economists|Guide to Codex for Economists]]
 
+## Anthropic
+
+- [[summaries/how-scientists-use-claude|How Scientists Use Claude]]
+
 ## Anton Korinek
 
 *University of Virginia / Brookings*

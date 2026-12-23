@@ -43,6 +43,7 @@ This article provides the only empirical data on AI coding tool adoption among r
   - [[concepts/ai-for-science-policy]]
 
 - **Related Summaries**
+  - [[summaries/how-scientists-use-claude]]
   - [[summaries/claude-code-what-comes-next]]
   - [[summaries/agentic-everything]]
   - [[summaries/ai-agents-econ-research]]

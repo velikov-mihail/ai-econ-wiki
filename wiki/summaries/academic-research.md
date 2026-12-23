@@ -37,6 +37,7 @@ Vibe research, feedback machines, AI-assisted academic writing, and the future o
 - [[research-paper-disappear|When Will the Research Paper Disappear?]] — Cowen on the obsolescence of static papers
 - [[korinek-2023|Generative AI for Economic Research]] — Korinek on use cases and implications for economists
 - [[snyderbench-hall|Can AI Out-Research My PhD Advisor? (SnyderBench)]] — Hall: 2026 models beat a leading political scientist's published research *designs* (up to 93% of comparisons) but mostly not the *questions*, on which PhD graders barely agree
+- [[how-scientists-use-claude|How Scientists Use Claude (Anthropic)]] — 207,000 research sessions: heavy use for data analysis and writing, little for ideation; use tracks what AI can verify; acceleration scenarios by field
 
 ### Empirical Workflows & Verification
 - [[cc-series-12-empirical-research|How I Use Claude Code for Empirical Research]] — Cunningham's MixtapeTools, Referee 2, cross-language replication

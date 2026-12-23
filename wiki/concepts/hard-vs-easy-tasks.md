@@ -2,13 +2,14 @@
 title: "Hard vs. Easy Tasks with AI"
 tags: [concept, theory, productivity]
 sources:
+  - "[[summaries/how-scientists-use-claude.md]]"
   - "[[summaries/thread-arindube.md]]"
   - "[[summaries/voice-dictation.md]]"
   - "[[summaries/using-llms-cursor.md]]"
   - "[[summaries/my-claude-code-setup.md]]"
   - "[[summaries/korinek-2023.md]]"
   - "[[summaries/guide-which-ai.md]]"
-date_updated: 2026-04-03
+date_updated: 2026-12-22
 ---
 
 # Hard vs. Easy Tasks with AI
@@ -23,6 +24,8 @@ Examples of the inversion:
 
 - **"Hard" tasks AI handles well**: Drafting papers, writing complex code, synthesizing multiple sources, translating between programming languages
 - **"Easy" tasks AI struggles with**: Precise counting, exact formatting, maintaining consistency across long documents, basic arithmetic without tools
+
+**Verifiability predicts what AI is good at.** Across 7,262 research tasks, AI capability scores correlate 0.78 with an index of how well a task suits reinforcement learning: easy to verify, easy to simulate, quick feedback ([[summaries/how-scientists-use-claude]]). Both measures were produced by LLM classifiers, so treat the size of the correlation as approximate.
 
 ## Practical Implications
 

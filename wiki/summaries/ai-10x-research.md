@@ -40,6 +40,7 @@ Highly relevant. Hall's vote-by-mail replication is the cleanest published demon
   - [[concepts/ai-research-tools]]
 
 - **Related Summaries**
+  - [[summaries/how-scientists-use-claude]]
   - [[summaries/snyderbench-hall]]
   - [[summaries/academics-wake-up-3]]
   - [[summaries/andrews-ai-research]]

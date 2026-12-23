@@ -2,6 +2,7 @@
 title: "Research Productivity"
 tags: [concept, productivity, project-management]
 sources:
+  - "[[summaries/how-scientists-use-claude.md]]"
   - "[[summaries/academic-tax-basics.md]]"
   - "[[summaries/ai-project-folders.md]]"
   - "[[summaries/applications-generative-ai.md]]"
@@ -10,7 +11,7 @@ sources:
   - "[[summaries/meeting-transcription.md]]"
   - "[[summaries/setup-vs-code.md]]"
   - "[[summaries/thread-alexolegimas.md]]"
-date_updated: 2026-04-03
+date_updated: 2026-12-22
 ---
 
 # Research Productivity
@@ -30,6 +31,8 @@ AI's impact on research productivity operates through several channels:
 ## Key Perspectives
 
 Multiple sources document dramatic time savings — tasks that previously took days reduced to hours. However, productivity gains are not automatic; they require investment in learning tools and designing effective workflows.
+
+**Usage and acceleration estimates.** Anthropic's study of 207,000 research sessions ([[summaries/how-scientists-use-claude]]) finds use concentrated in data analysis and writing, while ideation and data gathering, which surveyed scientists rate as most important, are underused. Its model implies output gains of roughly 1.35× to 2× if current capabilities were widely adopted, with the remaining human tasks as the bottleneck. These are scenarios from a company studying its own product, not measured gains.
 
 ## Practical Implications
 

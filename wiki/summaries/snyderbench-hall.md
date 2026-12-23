@@ -35,6 +35,7 @@ The task (an important question paired with a credible identification strategy) 
   - [[concepts/hard-vs-easy-tasks]]
 
 - **Related Summaries**
+  - [[summaries/how-scientists-use-claude]]
   - [[summaries/ai-10x-research]]
   - [[summaries/what-will-be-scarce]]
   - [[summaries/andrews-ai-research]]
